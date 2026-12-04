@@ -1,6 +1,6 @@
 # QNAP 환경 메모 (실측)
 
-QNAP TS-251 + Container Station에서 확인한 내용. 펌웨어/모델에 따라 일부 다르지만 대체로 유지된다.
+QNAP + Container Station(Celeron급 모델)에서 확인한 내용. 펌웨어/모델에 따라 일부 다르지만 대체로 유지된다.
 
 ## 경로
 
