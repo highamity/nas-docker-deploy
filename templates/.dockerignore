@@ -1,0 +1,13 @@
+# 이미지에 절대 넣지 않을 것들 (프로젝트에 맞게 조정)
+.git
+.gitignore
+.gitattributes
+__pycache__/
+*.py[cod]
+*.db
+.env
+*.log
+test_*.py
+README.md
+AGENTS.md
+scripts/
